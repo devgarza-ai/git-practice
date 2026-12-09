@@ -6,7 +6,7 @@ My goal is to prepare for cloud support, CloudOps, and junior cloud engineering 
 
 ## Current progress
 
-Status as of November 11, 2026:
+Status as of December 8, 2026:
 
 | Area | Completed work |
 | --- | --- |
@@ -15,10 +15,10 @@ Status as of November 11, 2026:
 | Foundation practice | Completed Linux, Bash, Git, networking, and beginner Python exercises and checkpoints; the original artifacts remain indexed below. |
 | AWS hands-on labs | Completed and documented eight labs in [aws-cloud-labs](https://github.com/devgarza-ai/aws-cloud-labs), with validation scope and cleanup recorded for each. |
 | Project 1: console build | Published [Resilient AWS CloudOps Web Service](https://github.com/devgarza-ai/aws-resilient-cloudops-service), including its two-AZ architecture, operations documentation, and measured recovery exercise. |
-| Terraform practice | Published eight numbered exercises in [terraform-practice](https://github.com/devgarza-ai/terraform-practice): seven runnable configurations and one HCL reference. Deployment evidence varies by exercise and is documented in that repository. |
+| Terraform practice | Published eight numbered course exercises (seven runnable roots and one HCL reference) and two guided, provider-free [reinforcement labs](https://github.com/devgarza-ai/terraform-practice/tree/main/reinforcement) in [terraform-practice](https://github.com/devgarza-ai/terraform-practice). Observed evidence includes module output wiring, input validation, and recovery from invalid input. |
 | Applied Terraform project | Deployed and verified the temporary [Pestech AWS preview](https://github.com/devgarza-ai/terraform-practice/tree/main/projects/pestech-preview) on November 6, 2026. Its Terraform source, provider lock file, deployment documentation, and desktop/mobile architecture layouts are published. |
 
-Linux, Bash, Git, networking, and Python remain active reinforcement areas alongside AWS and Terraform practice.
+Linux, Bash, Git, networking, and Python remain active reinforcement areas alongside AWS and Terraform practice. I am continuing targeted applications and preparing for Terraform Associate (004); the certification preparation and reusable module practice remain in progress.
 
 ## Foundation skills practiced
 
@@ -30,7 +30,7 @@ Linux, Bash, Git, networking, and Python remain active reinforcement areas along
 | Bash scripting | Variables, command substitution, conditionals, loops, directory checks, exit codes, and generated reports. |
 | Git and GitHub | Reviewing diffs, staging, committing, restoring changes, branching, merging, pulling, pushing, and checking published results. |
 | Networking | Interface and route inspection, DNS resolution, loopback versus all-interface binding, TCP listener inspection with `ss`, and HTTP checks with `curl`. |
-| Beginner Python | Interactive input, type conversion, loops, exception handling, and numeric range validation. |
+| Beginner Python | Interactive input, type conversion, loops, exception handling, and numeric range validation. Two additional guided/checkpoint scripts are published in [Python Cloud Resource Lab](https://github.com/devgarza-ai/python-cloud-resource-lab). |
 
 These are skills practiced through learning exercises and checkpoints. The linked artifacts provide the implementation details and recorded results.
 
@@ -84,11 +84,13 @@ Each lab records its validation scope and cleanup state. Observed behavior, conf
 
 The published [console-built portfolio project](https://github.com/devgarza-ai/aws-resilient-cloudops-service) connects a two-AZ VPC, private EC2 application servers, an Application Load Balancer, Auto Scaling replacement, Systems Manager administration, CloudWatch monitoring, and CloudTrail auditing.
 
-Its [recovery incident report](https://github.com/devgarza-ai/aws-resilient-cloudops-service/blob/main/docs/incidents/recovery-incident.md) documents measured client impact, including failed requests and the recovered application state. This is a completed console implementation; its Terraform rebuild is planned.
+Its [recovery incident report](https://github.com/devgarza-ai/aws-resilient-cloudops-service/blob/main/docs/incidents/recovery-incident.md) documents measured client impact, including failed requests and the recovered application state. This is a completed console implementation; its Terraform rebuild remains planned. Separate Terraform practice is building the foundations for that work.
 
 ### Terraform practice and Pestech preview
 
 The [Terraform practice repository](https://github.com/devgarza-ai/terraform-practice) contains eight numbered exercises covering VPC foundations, HCL syntax, S3, remote state, EC2/Nginx bootstrapping, static website delivery, AWS data sources, and input variables. The HCL exercise is a reference; the other seven are runnable configurations. Course-based exercises and their validation records are separate from applied deployment evidence.
+
+The [guided reinforcement labs](https://github.com/devgarza-ai/terraform-practice/tree/main/reinforcement) document two subsequent local exercises. A reusable naming module demonstrated child inputs and outputs; the configuration-inputs lab demonstrated required inputs, an environment allowlist, local expressions, and successful recovery from a rejected input. Both were provider-free plans, not live deployments or independent assessments.
 
 The [Pestech preview](https://github.com/devgarza-ai/terraform-practice/tree/main/projects/pestech-preview) is an applied Terraform deployment using EC2/Nginx, private S3 release storage, scoped IAM permissions, SSM deployment, and CloudFront viewer HTTPS. Its [verification record](https://github.com/devgarza-ai/terraform-practice/blob/main/projects/pestech-preview/docs/verification.md) documents runtime checks and a final Terraform plan with no pending changes. The [source-publication commit](https://github.com/devgarza-ai/terraform-practice/commit/028c976c786a64966c2658c41fd84d296f09b50a), dated November 7, 2026 (UTC), added the Terraform source and separate desktop/mobile architecture layouts.
 
@@ -106,12 +108,13 @@ Edit → Check status → Review diff → Stage → Commit → Push → Verify o
 
 ## Planned next steps
 
-1. Begin targeted applications using the published console portfolio project and supporting labs, focusing on remote U.S. cloud support, CloudOps, AWS/Linux support, junior cloud engineering, MSP, and contract opportunities.
-2. Deepen Terraform practice and prepare for HashiCorp Certified: Terraform Associate (004).
-3. Rebuild Project 1 with Terraform, then verify and document the infrastructure and recovery behavior.
-4. Build Projects 2–3 with Terraform while continuing applications and portfolio improvements.
-5. Prepare for AWS Certified Solutions Architect – Associate (SAA-C03) alongside practical work.
-6. Continue AWS reinforcement through Cloud Quest and AWS Educate, with regular Linux, networking, Git, and Python review.
+1. Continue targeted applications using the published console portfolio project and supporting labs, focusing on remote U.S. cloud support, CloudOps, AWS/Linux support, junior cloud engineering, MSP, and contract opportunities.
+2. Reinforce Terraform input validation, expressions, collection transformations, state, and module boundaries; finish the course and prepare for HashiCorp Certified: Terraform Associate (004).
+3. Resume the remaining Pestech production configuration and verification after the current Terraform learning priority; a preview is not a production release.
+4. Rebuild Project 1 with Terraform, then verify and document the infrastructure and recovery behavior.
+5. Build Projects 2–3 with Terraform as the roadmap allows, while continuing applications and portfolio improvements.
+6. Prepare for AWS Certified Solutions Architect – Associate (SAA-C03) alongside practical work.
+7. Continue AWS reinforcement through Cloud Quest and AWS Educate, with regular Linux, networking, Git, and Python review.
 
 These are planned next steps. Completed work is identified in the progress summary and linked project records.
 
